@@ -1,0 +1,7 @@
+name = "feedhook-discord-worker"
+main = "src/worker.js"
+compatibility_date = "2026-01-01"
+
+# After deploy, set the two secrets (Workers dashboard → Settings → Variables, or wrangler):
+#   wrangler secret put FEEDHOOK_SECRET       # the "secret" returned when you created the subscription
+#   wrangler secret put DISCORD_WEBHOOK_URL   # Discord → Server Settings → Integrations → Webhooks
